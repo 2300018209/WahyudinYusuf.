@@ -1,0 +1,11 @@
+<resources>
+    <string name="judul_mobil_1">MOBIL FERRARI MERAH</string>
+    <string name="judul_mobil_2">MOBIL SPORT KEREN BENER</string>
+    <string name="judul_mobil_3">MOBIL MERAH MERONA ANJAY BENER</string>
+    <string name="tombol_suka">Suka</string>
+    <string name="tombol_bagikan">Bagikan</string>
+    <string name="tombol_kembali">Kembali</string>
+    <string name="app_name">app name</string>
+    <string name="deskripsi1">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industrys standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum</string>
+    <string name="deskripsi2">Ferrari adalah mobil sport mewah asal Italia yang dikenal dengan performa luar biasa, desain elegan, dan teknologi canggih di dunia otomotif. Didirikan oleh Enzo Ferrari pada tahun 1939, merek ini identik dengan kecepatan, kemewahan, dan eksklusivitas. Setiap model Ferrari dirancang dengan detail presisi, mesin bertenaga tinggi, serta aerodinamika yang mendukung performa maksimal di lintasan maupun jalan raya. Ciri khasnya adalah warna merah “Rosso Corsa” dan logo kuda jingkrak yang melambangkan kekuatan serta semangat balap. Ferrari tidak hanya menjadi simbol status, tetapi juga karya seni yang menggabungkan inovasi teknik dan passion terhadap kecepatan.</string>
+</resources>
